@@ -40,7 +40,7 @@ The agent will automatically apply the Y2K style guidelines and run the export s
 
 Here are some samples included in the `examples/` directory:
 
-| Eames lounger | Good Mood Club | Paddle Pop | Chopper Bike |
+| Eames lounger | Rubiks Cube | Paddle Pop | Chopper Bike |
 | :---: | :---: | :---: | :---: |
 | ![Eames Lounger](examples/designer_sticker_eames.png) | ![Rubiks Cube](examples/sticker_rubiks_cube.png) | ![Paddle pop](examples/sticker_paddle_pop.png) | ![Chopper](examples/sticker_chopper_bike.png)|
 

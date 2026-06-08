@@ -40,9 +40,9 @@ The agent will automatically apply the Y2K style guidelines and run the export s
 
 Here are some samples included in the `examples/` directory:
 
-| Coffee Cup | Good Mood Club | Paddle Pop | Chopper Bike |
+| Eames lounger | Good Mood Club | Paddle Pop | Chopper Bike |
 | :---: | :---: | :---: | :---: |
-| ![Coffee Cup](examples/coffee_cup.png) | ![Good Mood Club](examples/good_mood_club.png) | ![Paddle Pop](examples/paddle_pop.png) | ![Chopper Bike](examples/chopper_bike.png) |
+| ![Eames Lounger](examples/designer_sticker_eames.png) | ![Rubiks Cube](examples/sticker_rubiks_cube.png) | ![Paddle Pop](examples/sticker_paddle_pop.png) | ![Chopper Bike](examples/sticker_chopper_bike.png) |
 
 ---
 Created with ❤️ for designers and sticker enthusiasts.
